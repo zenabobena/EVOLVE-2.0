@@ -1,0 +1,11 @@
+{
+  "name": "EVOLVE 2.0",
+  "description": "A comprehensive lifestyle tracking application featuring a 24-hour atom-based schedule, intermittent fasting tracking, daily journaling with AI correlations, and a research hub to verify social media claims using Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
